@@ -1,7 +1,7 @@
-import './Button.modules.css';
+import styles from './Button.module.css';
 
 export const Button = ({name}) => {
     return (
-        <button className="button">{name}</button>
+        <button className={styles.button}>{name}</button>
     );
 };
